@@ -105,30 +105,18 @@
   <main class="card">
     <section class="panel">
       <h1>Main Hub</h1>
-      <p>Enter credentials to access the Main Hub.</p>
-      <label for="username">Username</label>
-      <input id="username" name="username" autocomplete="off" />
-      <label for="password">Password</label>
-      <input id="password" name="password" type="password" autocomplete="off" />
-      <button type="button" id="hubSubmit">Continue</button>
-      <p class="error" id="hubError">Main Hub authentication is incorrect. Please try again.</p>
+      <p>Private projects and applications.</p>
+      <a class="cta" href="https://hub.toepiebotha.com">Sign in to Main Hub</a>
     </section>
 
     <section class="panel">
       <h1>Toepie 3000 - Folio Edition</h1>
-      <p>Jump straight into the app to manage your workflows.</p>
+      <p>Direct access to the Folio toolkit. No Main Hub account required.</p>
       <a class="cta" href="https://toepie3000.toepiebotha.com" target="_blank" rel="noreferrer">Launch App</a>
     </section>
 
     <p class="footer">Questions? <a href="mailto:bothajohan@outlook.com">Email Johan</a></p>
   </main>
-  <script>
-    const submit = document.getElementById('hubSubmit');
-    const error = document.getElementById('hubError');
-
-    submit.addEventListener('click', () => {
-      error.classList.add('show');
-    });
-  </script>
+  
 </body>
 </html>
